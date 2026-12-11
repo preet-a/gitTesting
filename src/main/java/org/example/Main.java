@@ -6,6 +6,10 @@ public class Main {
     public static void main(String[] args) {
         int second = 2;
         int first = 0;
+        //first commit
+        //second minor commit
+        //third minor commit
+        //Some minor commit
         System.out.printf("Hello and welcome!");
 
         int first = 1;
