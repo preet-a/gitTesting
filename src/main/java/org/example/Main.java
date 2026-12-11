@@ -4,6 +4,7 @@ package org.example;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
+        int second = 2;
         int first = 0;
         System.out.printf("Hello and welcome!");
 
